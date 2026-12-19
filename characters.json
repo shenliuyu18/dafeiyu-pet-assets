@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-26T03:24:51Z",
+  "generatedAt": "2026-12-19T05:54:08Z",
   "packs": [
     {
       "id": "dsh1",
@@ -15,6 +15,9 @@
       "liteZip": "dsh1-lite.zip",
       "liteZipBytes": 51758701,
       "liteUrl": "https://github.com/shenliuyu18/dafeiyu-pet-assets/releases/download/packs-1.0.1/dsh1-lite.zip",
+      "macZip": "dsh1-mac.zip",
+      "macZipBytes": 80129722,
+      "macUrl": "https://github.com/shenliuyu18/dafeiyu-pet-assets/releases/download/packs-1.0.1/dsh1-mac.zip",
       "version": "1.0.1"
     },
     {
@@ -45,6 +48,9 @@
       "liteZip": "claude-lite.zip",
       "liteZipBytes": 25525501,
       "liteUrl": "https://github.com/shenliuyu18/dafeiyu-pet-assets/releases/download/packs-1.0.1/claude-lite.zip",
+      "macZip": "claude-mac.zip",
+      "macZipBytes": 37639193,
+      "macUrl": "https://github.com/shenliuyu18/dafeiyu-pet-assets/releases/download/packs-1.0.1/claude-mac.zip",
       "version": "1.0.1"
     },
     {
@@ -60,6 +66,9 @@
       "liteZip": "gemini-lite.zip",
       "liteZipBytes": 19222296,
       "liteUrl": "https://github.com/shenliuyu18/dafeiyu-pet-assets/releases/download/packs-1.0.1/gemini-lite.zip",
+      "macZip": "gemini-mac.zip",
+      "macZipBytes": 28470907,
+      "macUrl": "https://github.com/shenliuyu18/dafeiyu-pet-assets/releases/download/packs-1.0.1/gemini-mac.zip",
       "version": "1.0.1"
     },
     {
@@ -75,6 +84,9 @@
       "liteZip": "glm-lite.zip",
       "liteZipBytes": 20414835,
       "liteUrl": "https://github.com/shenliuyu18/dafeiyu-pet-assets/releases/download/packs-1.0.1/glm-lite.zip",
+      "macZip": "glm-mac.zip",
+      "macZipBytes": 29466238,
+      "macUrl": "https://github.com/shenliuyu18/dafeiyu-pet-assets/releases/download/packs-1.0.1/glm-mac.zip",
       "version": "1.0.1"
     },
     {
@@ -82,14 +94,17 @@
       "name": "GPT娘v2",
       "description": "2026-11 GPT 生成第二批次，92 个透明 WebP 精灵图动作（待机、点击回应、吃喝、节日、工作状态、余额、碎碎念等）。",
       "actions": 92,
-      "zip": "gptv2-full.zip",
+      "zip": "gpt-full.zip",
       "zipBytes": 101695792,
       "plusFor": "",
       "cover": "https://raw.githubusercontent.com/shenliuyu18/dafeiyu-pet-assets/main/covers/gptv2.webp",
-      "url": "https://github.com/shenliuyu18/dafeiyu-pet-assets/releases/download/packs-1.0.1/gptv2-full.zip",
-      "liteZip": "gptv2-lite.zip",
+      "url": "https://github.com/shenliuyu18/dafeiyu-pet-assets/releases/download/packs-1.0.1/gpt-full.zip",
+      "liteZip": "gpt-lite.zip",
       "liteZipBytes": 22175452,
-      "liteUrl": "https://github.com/shenliuyu18/dafeiyu-pet-assets/releases/download/packs-1.0.1/gptv2-lite.zip",
+      "liteUrl": "https://github.com/shenliuyu18/dafeiyu-pet-assets/releases/download/packs-1.0.1/gpt-lite.zip",
+      "macZip": "gpt-mac.zip",
+      "macZipBytes": 36114787,
+      "macUrl": "https://github.com/shenliuyu18/dafeiyu-pet-assets/releases/download/packs-1.0.1/gpt-mac.zip",
       "version": "1.0.1"
     },
     {
@@ -105,6 +120,9 @@
       "liteZip": "grok-lite.zip",
       "liteZipBytes": 22171847,
       "liteUrl": "https://github.com/shenliuyu18/dafeiyu-pet-assets/releases/download/packs-1.0.1/grok-lite.zip",
+      "macZip": "grok-mac.zip",
+      "macZipBytes": 31853049,
+      "macUrl": "https://github.com/shenliuyu18/dafeiyu-pet-assets/releases/download/packs-1.0.1/grok-mac.zip",
       "version": "1.0.1"
     },
     {
@@ -120,6 +138,9 @@
       "liteZip": "kimi-lite.zip",
       "liteZipBytes": 19159260,
       "liteUrl": "https://github.com/shenliuyu18/dafeiyu-pet-assets/releases/download/packs-1.0.1/kimi-lite.zip",
+      "macZip": "kimi-mac.zip",
+      "macZipBytes": 27140060,
+      "macUrl": "https://github.com/shenliuyu18/dafeiyu-pet-assets/releases/download/packs-1.0.1/kimi-mac.zip",
       "version": "1.0.1"
     },
     {
@@ -135,6 +156,9 @@
       "liteZip": "qwen-lite.zip",
       "liteZipBytes": 20212373,
       "liteUrl": "https://github.com/shenliuyu18/dafeiyu-pet-assets/releases/download/packs-1.0.1/qwen-lite.zip",
+      "macZip": "qwen-mac.zip",
+      "macZipBytes": 30412982,
+      "macUrl": "https://github.com/shenliuyu18/dafeiyu-pet-assets/releases/download/packs-1.0.1/qwen-mac.zip",
       "version": "1.0.1"
     }
   ]
